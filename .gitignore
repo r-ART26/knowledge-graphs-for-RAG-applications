@@ -93,3 +93,6 @@ docker-compose.override.yml
 # --- LlamaIndex / LangChain cache ---
 .llama_index_cache/
 .langchain_cache/
+
+# Fichero de prueba temporal
+test_graph_extraction.py
